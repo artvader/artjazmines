@@ -1,0 +1,131 @@
+@theme {
+  --spacing: 0.25rem;
+  --text-caption: 0.75rem;
+  --text-card-title: 1.5rem;
+  --text-page-heading: 2.25rem;
+  --color-canvas: #060419;
+  --color-header-tint: rgb(6 4 25 / 0.72);
+  --color-header-fade: rgb(6 4 25 / 0.4);
+  --color-surface: #0d0b28;
+  --color-raised: #141230;
+  --color-hover: #1b0e27;
+  --color-muted: #b8b8c8;
+  --color-body: #c4c2d6;
+  --color-input: rgb(255 255 255 / 0.045);
+  --color-input-focus: rgb(112 99 180 / 0.18);
+  --color-accent: #acb0e3;
+  --color-pink: #ff5ec4;
+  --color-indigo: #2f39ba;
+  --color-border-muted: #4e4e6c;
+  --color-border-soft: #25233f;
+  --color-surface-deep: #09071c;
+  --color-canvas-glow: #0d0923;
+  --color-surface-glow: #141335;
+  --color-button-shadow: #181344;
+  --color-button-top: #3540bd;
+  --color-button-bottom: #2933a2;
+  --color-button-hover-top: #3a44c3;
+  --color-button-hover-bottom: #303aae;
+  --color-button-focus: #513485;
+  --color-secondary-top: #211c40;
+  --color-secondary-hover: #2a2148;
+  --color-secondary-focus: #423168;
+  --color-pink-focus: #513461;
+  --color-text-indigo: #626ae4;
+  --color-orchid: #f092dd;
+  --color-ember: #ffad55;
+  --color-pink-soft: #ffc8eb;
+  --color-pink-action: #ffc0ec;
+  --color-pink-action-hover: #ffd0f0;
+  --color-heading: rgb(247 245 255 / 0.8);
+  --color-card-edge: rgb(255 255 255 / 0.025);
+  --font-display: "Clash Grotesk", Arial, sans-serif;
+  --font-body: Satoshi, Arial, sans-serif;
+  --text-hero: 4.5rem;
+  --text-section: 2.25rem;
+  --radius-card: 0.5rem;
+  --spacing-section: 6rem;
+  --spacing-section-mobile: 3rem;
+  --spacing-page-gutter: 3rem;
+  --spacing-header: 4rem;
+  --container-content: 75rem;
+  --text-stat: 2.25rem;
+
+  --background-image-studio:
+    radial-gradient(
+      ellipse 90% 850px at 95% 120px,
+      rgb(66 54 148 / 0.22),
+      transparent 75%
+    ),
+    radial-gradient(
+      ellipse 80% 1000px at 0% 42%,
+      rgb(85 40 110 / 0.14),
+      transparent 75%
+    ),
+    radial-gradient(
+      ellipse 90% 1000px at 100% 85%,
+      rgb(47 57 186 / 0.14),
+      transparent 75%
+    ),
+    linear-gradient(
+      160deg,
+      var(--color-canvas) 0%,
+      var(--color-canvas-glow) 48%,
+      var(--color-canvas) 100%
+    );
+  --background-image-primary-action: linear-gradient(
+    180deg,
+    var(--color-button-top),
+    var(--color-button-bottom)
+  );
+  --background-image-primary-hover: linear-gradient(
+    180deg,
+    var(--color-button-hover-top),
+    var(--color-button-hover-bottom)
+  );
+  --background-image-secondary-action: linear-gradient(
+    180deg,
+    var(--color-secondary-top),
+    var(--color-raised)
+  );
+  --background-image-header-tint: linear-gradient(
+    var(--color-header-tint),
+    var(--color-header-fade) 70%,
+    transparent
+  );
+  --background-image-heading-accent: linear-gradient(
+    90deg,
+    var(--color-text-indigo),
+    var(--color-pink)
+  );
+  --background-image-material: url("/assets/images/about-material-texture.webp");
+  --background-image-hero-art: url("/assets/images/hero-material-texture.webp");
+  --background-image-digital-fire: url("/assets/images/services-digital-fire.webp");
+  --background-image-contact-texture: url("/assets/images/contact-sine-waves.webp");
+  --shadow-action:
+    0 4px 0 var(--color-button-shadow), 0 10px 24px rgb(33 30 102 / 0.25);
+  --shadow-action-hover:
+    0 5px 0 var(--color-button-shadow), 0 14px 28px rgb(47 57 186 / 0.25);
+  --shadow-action-active:
+    0 1px 0 var(--color-button-shadow), 0 4px 12px rgb(33 30 102 / 0.2);
+}
+
+@theme inline {
+  --background-image-card:
+    radial-gradient(
+      110% 85% at 100% 115%,
+      rgb(var(--bloom-b) / 0.56),
+      transparent 72%
+    ),
+    radial-gradient(
+      105% 110% at 0% 115%,
+      rgb(var(--bloom-a) / 0.76),
+      transparent 76%
+    ),
+    linear-gradient(
+      155deg,
+      var(--color-surface-deep) 8%,
+      var(--color-surface) 60%,
+      var(--color-surface-glow) 100%
+    );
+}

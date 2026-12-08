@@ -25,3 +25,13 @@ data/
 *.njsproj
 *.sln
 *.sw?
+
+# Nuxt generated output
+.nuxt/
+.output/
+
+# Local environment and deployment state
+.env
+.env.*
+!.env.example
+.wrangler/

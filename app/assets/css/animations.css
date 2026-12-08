@@ -1,0 +1,37 @@
+@keyframes ember-rise {
+  0% {
+    opacity: 0;
+    translate: 0 0;
+    scale: 0.85;
+  }
+  12% {
+    opacity: 0.75;
+    scale: 1;
+  }
+  65% {
+    opacity: 0.45;
+  }
+  100% {
+    opacity: 0;
+    translate: 0 -105cqh;
+    scale: 0.5;
+  }
+}
+
+@keyframes ember-sway {
+  from {
+    transform: translateX(calc(var(--ember-drift) * -1));
+  }
+  to {
+    transform: translateX(var(--ember-drift));
+  }
+}
+
+@keyframes contact-wave-flow {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
